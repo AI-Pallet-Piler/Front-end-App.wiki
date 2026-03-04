@@ -1,60 +1,44 @@
-Welcome to the documentation wiki. This Progressive Web App (PWA) is designed for warehouse picker operators, featuring real-time 3D pallet visualization and seamless integration with the AI Pallet Piler backend.
+# WarePick
 
-## Quick Links
+Mobile-first warehouse picking PWA with 3D pallet visualization.
 
-| Page | Description |
-|------|-------------|
-| [[Getting Started]] | Installation, prerequisites, and running locally |
-| [[Project Structure]] | Directory layout and file organization |
-| [[Architecture]] | System design and data flow |
-| [[Pages and Features]] | Detailed documentation for each app page |
-| [[Components]] | Reusable UI components reference |
-| [[State Management]] | Zustand store and data models |
-| [[API Integration]] | Backend API endpoints and types |
-| [[Authentication]] | Badge login and JWT handling |
-| [[PWA Support]] | Progressive Web App configuration |
-| [[Deployment]] | Docker and environment setup |
-| [[Development]] | Scripts, code style, and testing |
-| [[Troubleshooting]] | Common issues and solutions |
+## Pages
 
-## Overview
-
-- A streamlined interface for viewing and executing picking orders
-- Real-time 3D visualization of pallet stacking instructions (powered by AI Pallet Piler algorithm)
-- Interactive warehouse floor navigation with optimized routing
-- Issue reporting and tracking system
-- Seamless integration with the backend API gateway
-
-The app is optimized for tablet devices used in warehouse environments with support for both light and dark themes.
+- [[Getting Started]] - Installation & setup
+- [[Project Structure]] - Folder layout
+- [[Architecture]] - System design
+- [[Pages and Features]] - App screens
+- [[Components]] - UI components
+- [[State Management]] - Zustand store
+- [[API Integration]] - Backend endpoints
+- [[Authentication]] - Badge login
+- [[PWA Support]] - Install as app
+- [[Deployment]] - Docker setup
+- [[Development]] - Dev workflow
+- [[Troubleshooting]] - Common issues
 
 ## Features
 
-| Feature | Description |
-|---------|-------------|
-| **Order Dashboard** | View all orders with status indicators (pending, in-progress, completed) |
-| **3D Pallet Visualization** | Interactive Three.js viewer showing exact item placement on pallets |
-| **Warehouse Navigation** | SVG-based floor plan with real-time route guidance using Dijkstra pathfinding |
-| **Swipe-to-Confirm** | Touch-friendly gesture to confirm item picks |
-| **Issue Reporting** | Report damaged, missing, or blocked items with categorization |
-| **Badge Authentication** | Login via warehouse badge number with JWT token management |
-| **PWA Installation** | Install as native app on mobile/tablet devices |
-| **Offline Support** | Service worker for caching and offline operation |
-| **Dark/Light Theme** | Automatic theme switching based on device preference |
+- Order dashboard with status tracking
+- 3D pallet visualization (Three.js)
+- Warehouse map with route guidance
+- Swipe-to-confirm picking
+- Issue reporting
+- Badge authentication
+- PWA / offline support
 
 ## Tech Stack
 
-| Category | Technology |
-|----------|------------|
-| **Framework** | Next.js 16 (App Router) |
-| **Language** | TypeScript |
-| **Runtime** | React 19 |
-| **Styling** | Tailwind CSS |
-| **UI Components** | shadcn/ui + Radix UI primitives |
-| **3D Graphics** | Three.js + React Three Fiber + Drei |
-| **State Management** | Zustand (with persist middleware) |
-| **HTTP Client** | Native Fetch API |
-| **Icons** | Lucide React |
-| **Date Utilities** | date-fns |
-| **Package Manager** | pnpm |
-| **Container** | Docker (Node 22 Alpine) |
+- **Next.js 16** + React 19 + TypeScript
+- **Tailwind CSS** + shadcn/ui
+- **Three.js** + React Three Fiber
+- **Zustand** for state
 
+## Quick Start
+
+```bash
+pnpm install
+pnpm dev
+```
+
+Open http://localhost:3000
