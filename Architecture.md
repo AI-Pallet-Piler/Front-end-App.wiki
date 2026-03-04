@@ -1,32 +1,32 @@
 # Architecture
 
-This page describes the system architecture, component relationships, and data flow within the WarePick application.
+This page describes the system architecture, component relationships, and data flow within the application.
 
 ## System Overview
 
-WarePick is a client-side Progressive Web App that communicates with backend services through an API Gateway.
+this app is a client-side Progressive Web App that communicates with backend services through an API Gateway.
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
 │                         User Device                             │
 │  ┌───────────────────────────────────────────────────────────┐  │
-│  │                    WarePick PWA                           │  │
-│  │  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐     │  │
-│  │  │  Home   │  │ Picking │  │ Reports │  │Settings │     │  │
-│  │  │  Page   │  │  Page   │  │  Page   │  │  Page   │     │  │
-│  │  └────┬────┘  └────┬────┘  └────┬────┘  └────┬────┘     │  │
-│  │       │            │            │            │           │  │
-│  │       └────────────┴────────────┴────────────┘           │  │
+│  │                    PWA                                    │  │
+│  │  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐       │  │
+│  │  │  Home   │  │ Picking │  │ Reports │  │Settings │       │  │
+│  │  │  Page   │  │  Page   │  │  Page   │  │  Page   │       │  │
+│  │  └────┬────┘  └────┬────┘  └────┬────┘  └────┬────┘       │  │
+│  │       │            │            │            │            │  │
+│  │       └────────────┴────────────┴────────────┘            │  │
 │  │                         │                                 │  │
-│  │              ┌──────────▼──────────┐                     │  │
-│  │              │   Zustand Store     │                     │  │
-│  │              │  (orders, reports)  │                     │  │
-│  │              └──────────┬──────────┘                     │  │
+│  │              ┌──────────▼──────────┐                      │  │
+│  │              │   Zustand Store     │                      │  │
+│  │              │  (orders, reports)  │                      │  │
+│  │              └──────────┬──────────┘                      │  │
 │  │                         │                                 │  │
-│  │              ┌──────────▼──────────┐                     │  │
-│  │              │    API Client       │                     │  │
-│  │              │    (lib/api.ts)     │                     │  │
-│  │              └──────────┬──────────┘                     │  │
+│  │              ┌──────────▼──────────┐                      │  │
+│  │              │    API Client       │                      │  │
+│  │              │    (lib/api.ts)     │                      │  │
+│  │              └──────────┬──────────┘                      │  │
 │  └─────────────────────────┼─────────────────────────────────┘  │
 └─────────────────────────────┼───────────────────────────────────┘
                               │
