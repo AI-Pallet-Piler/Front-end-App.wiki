@@ -30,26 +30,6 @@ Authenticates warehouse workers using their badge number.
 - Auto-login support via URL parameters
 - Loading state during authentication
 
-### User Flow
-
-```
-┌─────────────────────────────────────┐
-│           Login Page                │
-├─────────────────────────────────────┤
-│                                     │
-│    ┌─────────────────────────┐      │
-│    │   Badge Number Input    │      │
-│    └─────────────────────────┘      │
-│                                     │
-│    ┌─────────────────────────┐      │
-│    │      Login Button       │      │
-│    └─────────────────────────┘      │
-│                                     │
-│    [ Error message if failed ]      │
-│                                     │
-└─────────────────────────────────────┘
-```
-
 ### Auto-Login
 
 Supports deep-linking from external systems:
@@ -85,32 +65,7 @@ Displays all picking orders with status, priority, and actions.
 - Pull-to-refresh
 - Error handling with retry
 
-### Layout
 
-```
-┌─────────────────────────────────────┐
-│  Header: "My Orders"                │
-│  ● 1 In Progress  ○ 3 Pending       │
-├─────────────────────────────────────┤
-│                                     │
-│  ┌─ In Progress ──────────────────┐ │
-│  │ Order #12345                   │ │
-│  │ Customer: Acme Corp            │ │
-│  │ [████████░░] 80%               │ │
-│  │ [Continue] [Report Issue]      │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌─ Ready to Pick ────────────────┐ │
-│  │ Order #12346  ⚡ High Priority │ │
-│  │ Customer: Beta Inc             │ │
-│  │ 5 items • ~2 pallets           │ │
-│  │ [Start Order]                  │ │
-│  └────────────────────────────────┘ │
-│                                     │
-├─────────────────────────────────────┤
-│  [Home] [Active] [Reports] [Settings]│
-└─────────────────────────────────────┘
-```
 
 ### Order Card Information
 
@@ -151,44 +106,7 @@ Guides the picker through order fulfillment with 3D visualization and navigation
 - Issue reporting
 - Order completion
 
-### Layout
 
-```
-┌─────────────────────────────────────┐
-│  ← Back    Order #12345    ⚠️ Report│
-├─────────────────────────────────────┤
-│  Progress: [████████░░] 8/10 items  │
-├─────────────────────────────────────┤
-│                                     │
-│  Current Task                       │
-│  ┌────────────────────────────────┐ │
-│  │ Location: A-03-02              │ │
-│  │ Product: Widget Pro            │ │
-│  │ SKU: WGT-001                   │ │
-│  │ Quantity: 3                    │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │                                │ │
-│  │     3D Pallet Viewer           │ │
-│  │     (highlighted item)         │ │
-│  │                                │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │     Warehouse Navigator        │ │
-│  │     (route to location)        │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │  ══════════════►  Swipe to     │ │
-│  │                   Confirm      │ │
-│  └────────────────────────────────┘ │
-│                                     │
-├─────────────────────────────────────┤
-│  [Home] [Active] [Reports] [Settings]│
-└─────────────────────────────────────┘
-```
 
 ### Task Workflow
 
@@ -236,31 +154,7 @@ View and create issue reports for warehouse problems.
 - Report type categorization
 - Chronological sorting
 
-### Layout
 
-```
-┌─────────────────────────────────────┐
-│  📋 Reports              [+ Create] │
-├─────────────────────────────────────┤
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │ Order #12345                   │ │
-│  │ 2 hours ago          [Missing] │ │
-│  │ Location: A-03-02              │ │
-│  │ "Item not found at location"   │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │ Order #12340                   │ │
-│  │ Yesterday            [Damaged] │ │
-│  │ SKU: WGT-001                   │ │
-│  │ "Box was crushed"              │ │
-│  └────────────────────────────────┘ │
-│                                     │
-├─────────────────────────────────────┤
-│  [Home] [Active] [Reports] [Settings]│
-└─────────────────────────────────────┘
-```
 
 ### Report Types
 
@@ -273,32 +167,6 @@ View and create issue reports for warehouse problems.
 
 ### Create Report Dialog
 
-```
-┌─────────────────────────────────────┐
-│  Create Report                   ✕  │
-├─────────────────────────────────────┤
-│                                     │
-│  Issue Type                         │
-│  [Missing] [Damaged] [Blocked] [Other]│
-│                                     │
-│  Order Number                       │
-│  ┌─────────────────────────────┐    │
-│  │ 12345                       │    │
-│  └─────────────────────────────┘    │
-│                                     │
-│  Location (optional)                │
-│  ┌─────────────────────────────┐    │
-│  │ A-03-02                     │    │
-│  └─────────────────────────────┘    │
-│                                     │
-│  Description                        │
-│  ┌─────────────────────────────┐    │
-│  │ Describe the issue...       │    │
-│  └─────────────────────────────┘    │
-│                                     │
-│           [Cancel] [Submit]         │
-└─────────────────────────────────────┘
-```
 
 ---
 
@@ -318,45 +186,6 @@ Display user profile, performance stats, and app preferences.
 - Notification toggle
 - Sign out
 
-### Layout
-
-```
-┌─────────────────────────────────────┐
-│  Settings                           │
-├─────────────────────────────────────┤
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │         👤                     │ │
-│  │    John Picker                 │ │
-│  │    Badge #4782                 │ │
-│  │    Warehouse A • Zone 3        │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  Today's Performance                │
-│  ┌──────────┐  ┌──────────┐        │
-│  │    12    │  │   94%    │        │
-│  │  Orders  │  │Efficiency│        │
-│  └──────────┘  └──────────┘        │
-│                                     │
-│  Preferences                        │
-│  ┌────────────────────────────────┐ │
-│  │ 🔔 Notifications     [ON/OFF] │ │
-│  │ 🔒 Privacy & Security      → │ │
-│  │ ❓ Help & Support          → │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │ WarePick App v1.0.0           │ │
-│  └────────────────────────────────┘ │
-│                                     │
-│  ┌────────────────────────────────┐ │
-│  │       🚪 Sign Out              │ │
-│  └────────────────────────────────┘ │
-│                                     │
-├─────────────────────────────────────┤
-│  [Home] [Active] [Reports] [Settings]│
-└─────────────────────────────────────┘
-```
 
 ### Profile Information
 
