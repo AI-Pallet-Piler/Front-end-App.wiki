@@ -1,53 +1,55 @@
- Getting Started
-
-This guide will help you set up and run the application locally.
+# Getting Started
 
 ## Prerequisites
 
-Before you begin, ensure you have the following installed:
-
-| Requirement | Version | Purpose |
-|-------------|---------|---------|
-| Node.js | 22+ | JavaScript runtime |
-| pnpm | Latest | Package manager (recommended) |
-| Git | Latest | Version control |
-
-> **Note:** npm or yarn can be used instead of pnpm, but pnpm is recommended for faster installs and better disk efficiency.
+- Node.js 22+
+- pnpm (or npm/yarn)
+- Git
 
 ## Installation
 
-### 1. Clone the Repository
-
 ```bash
+# Clone and enter project
 git clone https://github.com/your-org/AI-Pallet-Piler.git
 cd AI-Pallet-Piler/Front-end-App
-```
 
-### 2. Install Dependencies
-
-```bash
-# Using pnpm (recommended)
+# Install dependencies
 pnpm install
 
-# Or using npm
-npm install
-
-# Or using yarn
-yarn install
+# Configure API URL
+echo "NEXT_PUBLIC_API_URL=http://localhost:8080/api/v1" > .env.local
 ```
 
-### 3. Configure Environment Variables
-
-Create a `.env.local` file in the project root:
+## Running
 
 ```bash
-cp .env.example .env.local
+# Development
+pnpm dev
+
+# Production
+pnpm build && pnpm start
 ```
 
-Edit `.env.local` with your configuration:
+Open http://localhost:3000
 
-```env
-NEXT_PUBLIC_API_URL=http://localhost:8080/api/v1
+## Backend Services
+
+For full functionality, start the backend:
+
+```bash
+cd ../Architecture
+docker-compose up -d
+```
+
+## VS Code Extensions
+
+- ESLint
+- Tailwind CSS IntelliSense
+- Prettier
+
+---
+
+← [[Home]] | [[Project Structure]] →
 ```
 
 | Variable | Description | Default |
@@ -127,26 +129,6 @@ Install these extensions for the best experience:
 | Prettier | Code formatting |
 | TypeScript Vue Plugin (Volar) | TypeScript support |
 
-### Recommended Settings
 
-Add to `.vscode/settings.json`:
-
-```json
-{
-  "editor.formatOnSave": true,
-  "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "tailwindCSS.experimental.classRegex": [
-    ["cn\\(([^)]*)\\)", "'([^']*)'"]
-  ]
-}
-```
-
-## Next Steps
-
-- [[Project Structure]] - Understand the codebase organization
-- [[Architecture]] - Learn how the system works
-- [[Development]] - Development workflow and scripts
-
----
 
 ← [[Home]] | [[Project Structure]] →
