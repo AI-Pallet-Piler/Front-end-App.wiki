@@ -71,4 +71,4 @@ pnpm install
 # Start development server
 pnpm dev
 
-Open [http://localhost:3000](vscode-file://vscode-app/c:/Program%20Files/Microsoft%20VS%20Code/591199df40/resources/app/out/vs/code/electron-browser/workbench/workbench.html) in your browser.
+Open http://localhost:3000 in your browser.
