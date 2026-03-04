@@ -1,6 +1,6 @@
 # Project Structure
 
-This page explains the directory layout and file organization of the WarePick application.
+This page explains the directory layout and file organization of the application.
 
 ## Directory Overview
 
