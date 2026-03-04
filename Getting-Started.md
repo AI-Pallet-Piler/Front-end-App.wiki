@@ -46,3 +46,18 @@ NEXT_PUBLIC_API_URL=http://localhost:8080/api/v1
 ``` npm run dev ```
 
 if you open http://localhost:30000 you should see the login page meaning the setup is complete
+
+# Running with backend services
+navigate to the architecture directory and execute the following docker compose command:
+
+```
+cd ../Architecture
+docker compose up -d --build
+```
+
+This starts:
+
+* API Gateway (port 8080)
+* Backend service
+* Security API
+* Database
