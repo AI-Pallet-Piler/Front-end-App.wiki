@@ -1,6 +1,6 @@
 # Pages and Features
 
-This page documents each page in the WarePick application, including functionality, components used, and user interactions.
+This page documents each page in the application, including functionality, components used, and user interactions.
 
 ## Page Overview
 
