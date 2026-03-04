@@ -1,6 +1,4 @@
-# WarePick - Warehouse Picking App
-
-Welcome to the **WarePick** documentation wiki. This mobile-first Progressive Web App (PWA) is designed for warehouse picker operators, featuring real-time 3D pallet visualization and seamless integration with the AI Pallet Piler backend.
+Welcome to the documentation wiki. This Progressive Web App (PWA) is designed for warehouse picker operators, featuring real-time 3D pallet visualization and seamless integration with the AI Pallet Piler backend.
 
 ## Quick Links
 
@@ -20,8 +18,6 @@ Welcome to the **WarePick** documentation wiki. This mobile-first Progressive We
 | [[Troubleshooting]] | Common issues and solutions |
 
 ## Overview
-
-**WarePick** provides:
 
 - A streamlined interface for viewing and executing picking orders
 - Real-time 3D visualization of pallet stacking instructions (powered by AI Pallet Piler algorithm)
