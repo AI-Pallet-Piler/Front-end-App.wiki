@@ -1,6 +1,6 @@
  Getting Started
 
-This guide will help you set up and run the WarePick application locally.
+This guide will help you set up and run the application locally.
 
 ## Prerequisites
 
