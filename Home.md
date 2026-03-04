@@ -62,13 +62,3 @@ The app is optimized for tablet devices used in warehouse environments with supp
 | **Package Manager** | pnpm |
 | **Container** | Docker (Node 22 Alpine) |
 
-## Quick Start
-
-```bash
-# Install dependencies
-pnpm install
-
-# Start development server
-pnpm dev
-
-Open http://localhost:3000 in your browser.
