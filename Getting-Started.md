@@ -21,13 +21,28 @@ Before you begin, ensure you have the following installed:
 ```bash
 git clone https://github.com/your-org/AI-Pallet-Piler.git
 cd AI-Pallet-Piler/Front-end-App
-
+``` 
 ### 2. Install dependencies
-# Using pnpm (recommended)
+Using pnpm (recommended)
 pnpm install
 
-# Or using npm
+Or using npm
 npm install
 
-# Or using yarn
+Or using yarn
 yarn install
+
+### 3. Configure .env.local
+execute this command in the project root to create an .env file
+``` cp .env.example .env.local ```
+
+edit with your confifuration:
+Backend API Gateway URL: 
+```
+NEXT_PUBLIC_API_URL=http://localhost:8080/api/v1
+```
+
+### 4. Running the app seperatly and local
+``` npm run dev ```
+
+if you open http://localhost:30000 you should see the login page meaning the setup is complete
