@@ -1,4 +1,4 @@
-# WarePick
+# AI-Pallet Piler
 
 Mobile-first warehouse picking PWA with 3D pallet visualization.
 
