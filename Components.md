@@ -1,6 +1,6 @@
 # Components
 
-This page documents the reusable components in the WarePick application.
+This page documents the reusable components in the application.
 
 ## Component Categories
 
